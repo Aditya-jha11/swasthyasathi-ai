@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="SwasthyaSathi AI - Trusted multilingual public health guidance">
+
+    <title>SwasthyaSathi AI</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- ============================= -->
+<!-- APP CONTAINER                 -->
+<!-- ============================= -->
+
+<div class="app">
+
+    <!-- ========================= -->
+    <!-- SIDEBAR                   -->
+    <!-- ========================= -->
+
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">✚</div>
+
+            <div>
+                <h2>SwasthyaSathi</h2>
+                <span>AI Health Companion</span>
+            </div>
+        </div>
+
+
+        <div class="sidebar-section">
+
+            <p class="section-title">
+                QUICK ACCESS
+            </p>
+
+            <button class="side-item active" id="newChatBtn">
+                <span>＋</span>
+                New conversation
+            </button>
+
+            <button class="side-item" id="dengueBtn">
+                <span>🦟</span>
+                Dengue awareness
+            </button>
+
+            <button class="side-item" id="vaccinationBtn">
+                <span>💉</span>
+                Vaccination
+            </button>
+
+            <button class="side-item" id="preventionBtn">
+                <span>🛡️</span>
+                Prevention
+            </button>
+
+        </div>
+
+
+        <div class="sidebar-bottom">
+
+            <div class="trust-mini">
+                <div class="shield">✓</div>
+
+                <div>
+                    <strong>Safety First</strong>
+                    <small>Evidence-grounded guidance</small>
+                </div>
+            </div>
+
+            <div class="version">
+                Prototype v1.0
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- ========================= -->
+    <!-- MAIN CONTENT              -->
+    <!-- ========================= -->
+
+    <main class="main">
+
+        <!-- TOP BAR -->
+
+        <header class="topbar">
+
+            <div class="mobile-brand">
+                <div class="brand-icon">✚</div>
+                <strong>SwasthyaSathi</strong>
+            </div>
+
+            <div class="top-actions">
+
+                <button class="icon-btn" id="themeBtn"
+                        title="Toggle theme">
+                    ◐
+                </button>
+
+                <button class="language-btn" id="languageBtn">
+                    <span>🌐</span>
+                    <span id="currentLanguage">
+                        English
+                    </span>
+                    <span>⌄</span>
+                </button>
+
+            </div>
+
+        </header>
+
+
+        <!-- ========================= -->
+        <!-- HERO / CHAT AREA          -->
+        <!-- ========================= -->
+
+        <section class="content">
+
+            <div class="hero" id="hero">
+
+                <div class="status-pill">
+                    <span class="pulse"></span>
+                    AI HEALTH ASSISTANT
+                </div>
+
+                <h1>
+                    Better health decisions,
+                    <span>backed by evidence.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Ask health-awareness questions in
+                    English, Hindi or Odia. Get clear,
+                    safety-first guidance with transparent
+                    evidence.
+                </p>
+
+                <!-- TRUST FEATURES -->
+
+                <div class="trust-row">
+
+                    <div class="trust-card">
+                        <div class="trust-icon">🧠</div>
+
+                        <div>
+                            <strong>Evidence Grounded</strong>
+                            <small>Source-backed responses</small>
+                        </div>
+                    </div>
+
+
+                    <div class="trust-card">
+                        <div class="trust-icon">🛡️</div>
+
+                        <div>
+                            <strong>Safety First</strong>
+                            <small>Red-flag detection</small>
+                        </div>
+                    </div>
+
+
+                    <div class="trust-card">
+                        <div class="trust-icon">🌐</div>
+
+                        <div>
+                            <strong>Multilingual</strong>
+                            <small>English • हिंदी • ଓଡ଼ିଆ</small>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ========================= -->
+            <!-- CHAT WINDOW               -->
+            <!-- ========================= -->
+
+            <div class="chat-container" id="chatContainer">
+
+                <div class="messages" id="messages">
+
+                    <!-- messages injected here -->
+
+                </div>
+
+            </div>
+
+
+            <!-- ========================= -->
+            <!-- SUGGESTIONS               -->
+            <!-- ========================= -->
+
+            <div class="suggestions" id="suggestions">
+
+                <button class="suggestion"
+                        data-question="What are the common symptoms of dengue?">
+
+                    🦟
+                    <span>
+                        Dengue symptoms
+                    </span>
+
+                </button>
+
+
+                <button class="suggestion"
+                        data-question="I have had fever and body pain for 3 days.">
+
+                    🌡️
+                    <span>
+                        Fever for 3 days
+                    </span>
+
+                </button>
+
+
+                <button class="suggestion"
+                        data-question="How can I prevent mosquito-borne diseases?">
+
+                    🛡️
+                    <span>
+                        Prevention
+                    </span>
+
+                </button>
+
+
+                <button class="suggestion"
+                        data-question="Are antibiotics useful for viral fever?">
+
+                    💊
+                    <span>
+                        Health myth
+                    </span>
+
+                </button>
+
+            </div>
+
+
+            <!-- ========================= -->
+            <!-- INPUT AREA                -->
+            <!-- ========================= -->
+
+            <div class="input-wrapper">
+
+                <div class="input-box">
+
+                    <button class="voice-btn"
+                            id="voiceBtn"
+                            title="Voice input">
+
+                        🎤
+
+                    </button>
+
+
+                    <input
+                        type="text"
+                        id="userInput"
+                        placeholder="Ask a health-awareness question..."
+                        autocomplete="off"
+                    >
+
+
+                    <button class="send-btn"
+                            id="sendBtn">
+
+                        <span>➤</span>
+
+                    </button>
+
+                </div>
+
+
+                <div class="input-footer">
+
+                    <span>
+                        SwasthyaSathi provides health awareness,
+                        not a medical diagnosis.
+                    </span>
+
+                    <span class="secure">
+                        🔒 Privacy-first prototype
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ============================= -->
+    <!-- LANGUAGE MODAL                -->
+    <!-- ============================= -->
+
+    <div class="modal-overlay hidden"
+         id="languageModal">
+
+        <div class="modal">
+
+            <button class="close-modal"
+                    id="closeLanguage">
+                ×
+            </button>
+
+            <div class="modal-icon">🌐</div>
+
+            <h2>Choose your language</h2>
+
+            <p>
+                Select the language you are most comfortable with.
+            </p>
+
+
+            <div class="language-options">
+
+                <button class="language-option"
+                        data-lang="English">
+
+                    <strong>English</strong>
+                    <span>Continue in English</span>
+
+                </button>
+
+
+                <button class="language-option"
+                        data-lang="हिंदी">
+
+                    <strong>हिंदी</strong>
+                    <span>हिंदी में जारी रखें</span>
+
+                </button>
+
+
+                <button class="language-option"
+                        data-lang="ଓଡ଼ିଆ">
+
+                    <strong>ଓଡ଼ିଆ</strong>
+                    <span>ଓଡ଼ିଆରେ ଜାରି ରଖନ୍ତୁ</span>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ============================= -->
+    <!-- DETAIL MODAL                  -->
+    <!-- ============================= -->
+
+    <div class="modal-overlay hidden"
+         id="detailModal">
+
+        <div class="detail-modal">
+
+            <button class="close-modal"
+                    id="closeDetail">
+                ×
+            </button>
+
+            <div id="detailContent"></div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ============================= -->
+    <!-- TOAST                         -->
+    <!-- ============================= -->
+
+    <div class="toast hidden" id="toast">
+        <span>✓</span>
+        <span id="toastText">Done</span>
+    </div>
+
+</div>
+
+
+<script src="js/scenarios.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>
